@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>የቆሻሻ አወጋገድ ሪፖርት | Waste Management</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* ብጁ ስታይሎች (Custom Styles) */
+        :root {
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        /* App.tsx ላይ የተጠቀምከው ዋና ዳራ (Background) */
+        .vibrant-gradient {
+            background: linear-gradient(135deg, #fce7f3 0%, #fbcfe8 50%, #f9a8d4 100%);
+            min-height: 100vh;
+        }
+        /* የካርታው ምልክቶች ከሌሎች ነገሮች በላይ እንዳይወጡ */
+        .leaflet-container {
+            width: 100%;
+            height: 100%;
+            z-index: 10;
+        }
+        /* የፎንት ማስተካከያ ለ Tailwind */
+        .font-display {
+            font-family: 'Inter', sans-serif;
+            font-weight: 900;
+        }
+    </style>
+</head>
+<body class="vibrant-gradient">
+    <noscript>ይህን አፕሊኬሽን ለመጠቀም ጃቫ ስክሪፕት (JavaScript) ማብራት አለብዎት።</noscript>
+
+    <div id="root"></div>
+
+    <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
